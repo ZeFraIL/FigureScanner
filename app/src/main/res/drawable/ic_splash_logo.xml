@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Card Background -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M15,10 L85,10 A10,10 0,0,1 95,20 L95,80 A10,10 0,0,1 85,90 L15,90 A10,10 0,0,1 5,80 L5,20 A10,10 0,0,1 15,10 Z" />
+
+    <!-- Outer White Triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,22 L80,72 L20,72 Z" />
+
+    <!-- Inner Dark Accent Triangle -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M50,34 L72,66 L28,66 Z" />
+</vector>
